@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+# The gift appears to be a living creature or monster trapped inside the package, knocking to get out.
 TAG = "To Sam: If it starts knocking from the inside again, just give it the spare keys."
 
 
